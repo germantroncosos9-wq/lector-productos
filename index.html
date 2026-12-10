@@ -1374,7 +1374,218 @@ background:#fffafd!important;color:#563947!important;border-color:#f1ccdc!import
       .oai-card.navidad-oai-card.navidad-destello { animation: none; }
     }
 
-</style>
+
+    /* ===== TEMA 4: DEEP GRAPE ===== */
+    body[data-theme="grape"] {
+      --verde: #9256D8;
+      --verde-oscuro: #C49AF3;
+      --verde-suave: #33213F;
+      --fondo: #100C16;
+      --tarjeta: #21152D;
+      --texto: #F5F0FA;
+      --texto-suave: #B9A9C9;
+      --borde: #49345A;
+      --input: #17101F;
+      --sombra: rgba(0, 0, 0, .38);
+      --oai-fondo: #30203B;
+      --oai-borde: #9256D8;
+      color-scheme: dark;
+    }
+
+    body[data-theme="grape"] .estado,
+    body[data-theme="grape"] .buscador,
+    body[data-theme="grape"] .tarjeta,
+    body[data-theme="grape"] .lista-editor-head,
+    body[data-theme="grape"] .lista-editor-box,
+    body[data-theme="grape"] .lista-card,
+    body[data-theme="grape"] .lista-producto,
+    body[data-theme="grape"] .ayuda-panel,
+    body[data-theme="grape"] .ajustes-panel,
+    body[data-theme="grape"] .ajustes-btn,
+    body[data-theme="grape"] .sonido-btn {
+      background: var(--tarjeta) !important;
+      color: var(--texto) !important;
+      border-color: var(--borde) !important;
+      box-shadow: 0 3px 10px var(--sombra) !important;
+    }
+
+    body[data-theme="grape"] .listas-vista {
+      background: var(--fondo) !important;
+      color: var(--texto) !important;
+    }
+
+    body[data-theme="grape"] .app-intro h2,
+    body[data-theme="grape"] .estado strong,
+    body[data-theme="grape"] .etiqueta,
+    body[data-theme="grape"] .lista-prod-codigo,
+    body[data-theme="grape"] .lista-editor-head h2,
+    body[data-theme="grape"] .ayuda-cabecera h2 {
+      color: var(--verde-oscuro) !important;
+    }
+
+    body[data-theme="grape"] .app-intro p,
+    body[data-theme="grape"] footer,
+    body[data-theme="grape"] .etiqueta,
+    body[data-theme="grape"] .barras,
+    body[data-theme="grape"] .tiempo,
+    body[data-theme="grape"] .lista-card-meta,
+    body[data-theme="grape"] .lista-resumen,
+    body[data-theme="grape"] .lista-cantidad-label,
+    body[data-theme="grape"] .ayuda-pie {
+      color: var(--texto-suave) !important;
+    }
+
+    body[data-theme="grape"] .buscador input,
+    body[data-theme="grape"] input,
+    body[data-theme="grape"] .lista-agregar input,
+    body[data-theme="grape"] .lista-cantidad input,
+    body[data-theme="grape"] #listaCodigoInput {
+      background: var(--input) !important;
+      color: var(--texto) !important;
+      border-color: var(--borde) !important;
+    }
+
+    body[data-theme="grape"] input::placeholder,
+    body[data-theme="grape"] #listaCodigoInput::placeholder {
+      color: #A995BB !important;
+      opacity: 1 !important;
+    }
+
+    body[data-theme="grape"] button:not(.tema-btn) {
+      color: #FFFFFF;
+    }
+
+    body[data-theme="grape"] .btn-escanear,
+    body[data-theme="grape"] .botones-principal .btn-escanear,
+    body[data-theme="grape"] .lista-scan,
+    body[data-theme="grape"] .listas-nueva,
+    body[data-theme="grape"] .ayuda-contacto-btn,
+    body[data-theme="grape"] .popup-aviso-boton {
+      background: #8143C2 !important;
+      color: #FFFFFF !important;
+      border-color: #8143C2 !important;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, .25) !important;
+    }
+
+    body[data-theme="grape"] .btn-actualizar-secundario {
+      background: transparent !important;
+      color: #C49AF3 !important;
+      border-color: rgba(196, 154, 243, .55) !important;
+    }
+
+    body[data-theme="grape"] .listas-btn-principal,
+    body[data-theme="grape"] .ayuda-btn-principal {
+      background: #2B1C38 !important;
+      color: #D7B9FF !important;
+      border: 1px solid #69458A !important;
+    }
+
+    body[data-theme="grape"] .listas-volver,
+    body[data-theme="grape"] .lista-renombrar,
+    body[data-theme="grape"] .lista-add,
+    body[data-theme="grape"] .lista-cantidad button,
+    body[data-theme="grape"] .ayuda-cerrar {
+      background: #382746 !important;
+      color: #F5F0FA !important;
+      border-color: #59416D !important;
+    }
+
+    body[data-theme="grape"] .lista-borrar,
+    body[data-theme="grape"] .lista-eliminar {
+      background: #512A37 !important;
+      color: #FFE3EA !important;
+    }
+
+    body[data-theme="grape"] .codigo-card {
+      background: #8143C2 !important;
+      color: #FFFFFF !important;
+    }
+
+    body[data-theme="grape"] .codigo-card .etiqueta,
+    body[data-theme="grape"] .codigo-card .codigo-valor,
+    body[data-theme="grape"] .codigo-card .codigo-copiar-ayuda {
+      color: #FFFFFF !important;
+    }
+
+    body[data-theme="grape"] .oai-card:not(.super-oai-card):not(.navidad-oai-card) {
+      background: #30203B !important;
+      border-color: #9256D8 !important;
+    }
+
+    body[data-theme="grape"] .oai-card:not(.super-oai-card):not(.navidad-oai-card) .etiqueta,
+    body[data-theme="grape"] .oai-card:not(.super-oai-card):not(.navidad-oai-card) .oai-valor {
+      color: #D7B9FF !important;
+    }
+
+    body[data-theme="grape"] .progreso-actualizacion {
+      background: #21152D !important;
+      color: var(--texto) !important;
+    }
+    body[data-theme="grape"] .progreso-pista {
+      background: rgba(196, 154, 243, .18) !important;
+    }
+    body[data-theme="grape"] .progreso-barra {
+      background: #9256D8 !important;
+    }
+
+    body[data-theme="grape"] .aviso-base {
+      background: #332B1A !important;
+      border-color: #8A7135 !important;
+      color: #F5DF9A !important;
+    }
+
+    body[data-theme="grape"] .ayuda-seccion {
+      background: #2B1C38 !important;
+      color: var(--texto) !important;
+    }
+    body[data-theme="grape"] .ayuda-importante {
+      background: #332B1A !important;
+      border-color: #8A7135 !important;
+      color: #F5DF9A !important;
+    }
+    body[data-theme="grape"] .ayuda-consejo {
+      background: #1D332B !important;
+      border-color: #356B55 !important;
+      color: #DDF8E9 !important;
+    }
+    body[data-theme="grape"] .ayuda-contacto {
+      background: #1D332B !important;
+      border-color: #356B55 !important;
+      color: #E8FFF1 !important;
+    }
+
+    body[data-theme="grape"] .ajuste-fila + .ajuste-fila {
+      border-color: var(--borde) !important;
+    }
+
+    body[data-theme="grape"] .tema-btn {
+      background: var(--tarjeta);
+      color: var(--texto);
+      border-color: var(--borde);
+    }
+    body[data-theme="grape"] .tema-btn.activo {
+      background: #8143C2 !important;
+      border-color: #A879E8 !important;
+      color: #FFFFFF !important;
+    }
+
+    body[data-theme="grape"] .popup-aviso {
+      background: var(--tarjeta) !important;
+      color: var(--texto) !important;
+      border-top-color: #9256D8 !important;
+    }
+    body[data-theme="grape"] .popup-aviso h2 {
+      color: #D7B9FF !important;
+    }
+
+    /* Los diseños especiales de Navidad y Super OAI mantienen sus colores propios. */
+    body[data-theme="grape"] .navidad-precio-card,
+    body[data-theme="grape"] .navidad-oai-card,
+    body[data-theme="grape"] .super-oai-card {
+      color: inherit;
+    }
+
+  </style>
   <script src="https://unpkg.com/@zxing/browser@0.1.5"></script>
 
 </head>
@@ -1615,6 +1826,7 @@ background:#fffafd!important;color:#563947!important;border-color:#f1ccdc!import
       <button class="tema-btn activo" type="button" data-set-theme="default" aria-label="Tema clásico" title="Tema clásico">🌿</button>
       <button class="tema-btn" type="button" data-set-theme="dark" aria-label="Tema nocturno" title="Tema nocturno">🌙</button>
       <button class="tema-btn" type="button" data-set-theme="pink" aria-label="Tema rosa pastel" title="Tema rosa pastel">🌸</button>
+      <button class="tema-btn" type="button" data-set-theme="grape" aria-label="Tema Deep Grape" title="Deep Grape">🍇</button>
     </div>
 
 <footer>
@@ -3768,7 +3980,7 @@ background:#fffafd!important;color:#563947!important;border-color:#f1ccdc!import
 <script>
 (function () {
   const THEME_KEY = "lectorProductosTema";
-  const validThemes = ["default", "dark", "pink"];
+  const validThemes = ["default", "dark", "pink", "grape"];
 
   function applyTheme(theme) {
     if (!validThemes.includes(theme)) theme = "default";
