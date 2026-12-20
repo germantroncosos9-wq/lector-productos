@@ -1807,7 +1807,8 @@ background:#fffafd!important;color:#563947!important;border-color:#f1ccdc!import
 
   <header>
     <img
-      src="banner-cruz-verde.png"
+      id="bannerTema"
+      src="banner-cruz-verde-1.png"
       alt="Cruz Verde"
     >
     <h1>Lector de Productos</h1>
@@ -4197,6 +4198,23 @@ background:#fffafd!important;color:#563947!important;border-color:#f1ccdc!import
   function applyTheme(theme) {
     if (!validThemes.includes(theme)) theme = "default";
     document.body.setAttribute("data-theme", theme);
+
+    // Cada tema utiliza su propio banner, alojado junto a index.html.
+    const bannerPorTema = {
+      default: "banner-cruz-verde-1.png",
+      dark: "banner-cruz-verde-2.png",
+      pink: "banner-cruz-verde-3.png",
+      grape: "banner-cruz-verde-4.png",
+      cream: "banner-cruz-verde-5.png"
+    };
+    const banner = document.getElementById("bannerTema");
+    if (banner) {
+      banner.onerror = function () {
+        this.onerror = null;
+        this.src = "banner-cruz-verde.png";
+      };
+      banner.src = bannerPorTema[theme] || "banner-cruz-verde.png";
+    }
 
     document.querySelectorAll("[data-set-theme]").forEach(btn => {
       btn.classList.toggle("activo", btn.dataset.setTheme === theme);
