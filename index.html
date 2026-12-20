@@ -1585,7 +1585,218 @@ background:#fffafd!important;color:#563947!important;border-color:#f1ccdc!import
       color: inherit;
     }
 
-  </style>
+  
+
+    /* ===== TEMA 5: MORA CREMA ===== */
+    body[data-theme="cream"] {
+      --verde: #75449A;
+      --verde-oscuro: #56316F;
+      --verde-suave: #F1EAF5;
+      --fondo: #F8F5FA;
+      --tarjeta: #FFFFFF;
+      --texto: #382544;
+      --texto-suave: #806D8B;
+      --borde: #E2D6EA;
+      --input: #FFFFFF;
+      --sombra: rgba(76, 48, 94, .10);
+      --oai-fondo: #F1EAF5;
+      --oai-borde: #BFA6D0;
+      color-scheme: light;
+    }
+
+    body[data-theme="cream"] .estado,
+    body[data-theme="cream"] .buscador,
+    body[data-theme="cream"] .tarjeta,
+    body[data-theme="cream"] .lista-editor-head,
+    body[data-theme="cream"] .lista-editor-box,
+    body[data-theme="cream"] .lista-card,
+    body[data-theme="cream"] .lista-producto,
+    body[data-theme="cream"] .ayuda-panel,
+    body[data-theme="cream"] .ajustes-panel,
+    body[data-theme="cream"] .ajustes-btn,
+    body[data-theme="cream"] .sonido-btn {
+      background: var(--tarjeta) !important;
+      color: var(--texto) !important;
+      border-color: var(--borde) !important;
+      box-shadow: 0 3px 10px var(--sombra) !important;
+    }
+
+    body[data-theme="cream"] .listas-vista {
+      background: var(--fondo) !important;
+      color: var(--texto) !important;
+    }
+
+    body[data-theme="cream"] .app-intro h2,
+    body[data-theme="cream"] .estado strong,
+    body[data-theme="cream"] .etiqueta,
+    body[data-theme="cream"] .lista-prod-codigo,
+    body[data-theme="cream"] .lista-editor-head h2,
+    body[data-theme="cream"] .ayuda-cabecera h2 {
+      color: var(--verde-oscuro) !important;
+    }
+
+    body[data-theme="cream"] .app-intro p,
+    body[data-theme="cream"] footer,
+    body[data-theme="cream"] .barras,
+    body[data-theme="cream"] .tiempo,
+    body[data-theme="cream"] .lista-card-meta,
+    body[data-theme="cream"] .lista-resumen,
+    body[data-theme="cream"] .lista-cantidad-label,
+    body[data-theme="cream"] .ayuda-pie {
+      color: var(--texto-suave) !important;
+    }
+
+    body[data-theme="cream"] .buscador input,
+    body[data-theme="cream"] input,
+    body[data-theme="cream"] .lista-agregar input,
+    body[data-theme="cream"] .lista-cantidad input,
+    body[data-theme="cream"] #listaCodigoInput {
+      background: var(--input) !important;
+      color: var(--texto) !important;
+      border-color: var(--borde) !important;
+    }
+
+    body[data-theme="cream"] input::placeholder,
+    body[data-theme="cream"] #listaCodigoInput::placeholder {
+      color: #9B87A8 !important;
+      opacity: 1 !important;
+    }
+
+    body[data-theme="cream"] button:not(.tema-btn) {
+      color: #FFFFFF;
+    }
+
+    body[data-theme="cream"] .btn-escanear,
+    body[data-theme="cream"] .botones-principal .btn-escanear,
+    body[data-theme="cream"] .lista-scan,
+    body[data-theme="cream"] .listas-nueva,
+    body[data-theme="cream"] .ayuda-contacto-btn,
+    body[data-theme="cream"] .popup-aviso-boton {
+      background: #75449A !important;
+      color: #FFFFFF !important;
+      border-color: #75449A !important;
+      box-shadow: 0 4px 12px rgba(76, 48, 94, .14) !important;
+    }
+
+    body[data-theme="cream"] .btn-actualizar-secundario {
+      background: transparent !important;
+      color: #684184 !important;
+      border-color: rgba(104, 65, 132, .40) !important;
+    }
+
+    body[data-theme="cream"] .listas-btn-principal,
+    body[data-theme="cream"] .ayuda-btn-principal {
+      background: #F1EAF5 !important;
+      color: #684184 !important;
+      border: 1px solid #D5C2E1 !important;
+    }
+
+    body[data-theme="cream"] .listas-volver,
+    body[data-theme="cream"] .lista-renombrar,
+    body[data-theme="cream"] .lista-add,
+    body[data-theme="cream"] .lista-cantidad button,
+    body[data-theme="cream"] .ayuda-cerrar {
+      background: #EEE5F3 !important;
+      color: #56316F !important;
+      border-color: #D8C7E2 !important;
+    }
+
+    body[data-theme="cream"] .lista-borrar,
+    body[data-theme="cream"] .lista-eliminar {
+      background: #FBE9ED !important;
+      color: #963F58 !important;
+    }
+
+    body[data-theme="cream"] .codigo-card {
+      background: #75449A !important;
+      color: #FFFFFF !important;
+    }
+
+    body[data-theme="cream"] .codigo-card .etiqueta,
+    body[data-theme="cream"] .codigo-card .codigo-valor,
+    body[data-theme="cream"] .codigo-card .codigo-copiar-ayuda {
+      color: #FFFFFF !important;
+    }
+
+    body[data-theme="cream"] .oai-card:not(.super-oai-card):not(.navidad-oai-card) {
+      background: #F1EAF5 !important;
+      border-color: #BFA6D0 !important;
+    }
+
+    body[data-theme="cream"] .oai-card:not(.super-oai-card):not(.navidad-oai-card) .etiqueta,
+    body[data-theme="cream"] .oai-card:not(.super-oai-card):not(.navidad-oai-card) .oai-valor {
+      color: #56316F !important;
+    }
+
+    body[data-theme="cream"] .progreso-actualizacion {
+      background: #F1EAF5 !important;
+      color: var(--texto) !important;
+    }
+    body[data-theme="cream"] .progreso-pista {
+      background: rgba(117, 68, 154, .16) !important;
+    }
+    body[data-theme="cream"] .progreso-barra {
+      background: #75449A !important;
+    }
+
+    body[data-theme="cream"] .aviso-base {
+      background: #FFF8E5 !important;
+      border-color: #E9D69A !important;
+      color: #715719 !important;
+    }
+
+    body[data-theme="cream"] .ayuda-seccion {
+      background: #F6F1F8 !important;
+      color: var(--texto) !important;
+    }
+    body[data-theme="cream"] .ayuda-importante {
+      background: #FFF8E5 !important;
+      border-color: #E9D69A !important;
+      color: #715719 !important;
+    }
+    body[data-theme="cream"] .ayuda-consejo,
+    body[data-theme="cream"] .ayuda-contacto {
+      background: #F0F6F1 !important;
+      border-color: #CFE0D2 !important;
+      color: #365A40 !important;
+    }
+    body[data-theme="cream"] .ayuda-contacto-btn {
+      background: #75449A !important;
+      color: #FFFFFF !important;
+    }
+
+    body[data-theme="cream"] .ajuste-fila + .ajuste-fila {
+      border-color: var(--borde) !important;
+    }
+
+    body[data-theme="cream"] .tema-btn {
+      background: var(--tarjeta);
+      color: var(--texto);
+      border-color: var(--borde);
+    }
+    body[data-theme="cream"] .tema-btn.activo {
+      background: #75449A !important;
+      border-color: #9A72B5 !important;
+      color: #FFFFFF !important;
+    }
+
+    body[data-theme="cream"] .popup-aviso {
+      background: var(--tarjeta) !important;
+      color: var(--texto) !important;
+      border-top-color: #75449A !important;
+    }
+    body[data-theme="cream"] .popup-aviso h2 {
+      color: #56316F !important;
+    }
+
+    /* Los diseños especiales de Navidad y Super OAI mantienen sus colores propios. */
+    body[data-theme="cream"] .navidad-precio-card,
+    body[data-theme="cream"] .navidad-oai-card,
+    body[data-theme="cream"] .super-oai-card {
+      color: inherit;
+    }
+
+</style>
   <script src="https://unpkg.com/@zxing/browser@0.1.5"></script>
 
 </head>
@@ -1823,10 +2034,11 @@ background:#fffafd!important;color:#563947!important;border-color:#f1ccdc!import
     </div>
 
     <div class="tema-selector" aria-label="Seleccionar tema">
-      <button class="tema-btn activo" type="button" data-set-theme="default" aria-label="Tema clásico" title="Tema clásico">🌿</button>
-      <button class="tema-btn" type="button" data-set-theme="dark" aria-label="Tema nocturno" title="Tema nocturno">🌙</button>
-      <button class="tema-btn" type="button" data-set-theme="pink" aria-label="Tema rosa pastel" title="Tema rosa pastel">🌸</button>
-      <button class="tema-btn" type="button" data-set-theme="grape" aria-label="Tema Deep Grape" title="Deep Grape">🍇</button>
+      <button class="tema-btn activo" type="button" data-set-theme="default" aria-label="Tema clásico" title="Tema clásico">🌿🤍</button>
+      <button class="tema-btn" type="button" data-set-theme="dark" aria-label="Tema nocturno" title="Tema nocturno">🌙🖤</button>
+      <button class="tema-btn" type="button" data-set-theme="pink" aria-label="Tema rosa pastel" title="Tema rosa pastel">🌸🤍</button>
+      <button class="tema-btn" type="button" data-set-theme="grape" aria-label="Tema Deep Grape" title="Deep Grape">🍇🖤</button>
+      <button class="tema-btn" type="button" data-set-theme="cream" aria-label="Tema Mora Crema" title="Mora Crema">🍇🤍</button>
     </div>
 
 <footer>
@@ -3980,7 +4192,7 @@ background:#fffafd!important;color:#563947!important;border-color:#f1ccdc!import
 <script>
 (function () {
   const THEME_KEY = "lectorProductosTema";
-  const validThemes = ["default", "dark", "pink", "grape"];
+  const validThemes = ["default", "dark", "pink", "grape", "cream"];
 
   function applyTheme(theme) {
     if (!validThemes.includes(theme)) theme = "default";
